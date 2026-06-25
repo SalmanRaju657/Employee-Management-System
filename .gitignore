@@ -1,0 +1,21 @@
+# Django virtual environment
+Django/env/
+
+# Python
+__pycache__/
+*.pyc
+
+# React dependencies
+frontend/node_modules/
+
+# React build
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Database (optional)
+# Django/db.sqlite3
